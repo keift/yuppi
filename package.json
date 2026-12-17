@@ -2,7 +2,7 @@
   "name": "yuppi",
   "version": "2.0.0",
   "description": "Portable and simple schemas for property validation.",
-  "license": "Apache-2.0",
+  "license": "MIT",
   "homepage": "https://github.com/keift/yuppi",
   "repository": "https://github.com/keift/yuppi",
   "scripts": {
