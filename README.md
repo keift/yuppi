@@ -28,31 +28,18 @@
   <img src="https://img.shields.io/npm/unpacked-size/yuppi?label=size&color=00bc7d"/>
 </div>
 
-## Contents
-
-- [About](#about)
-- [Features](#features)
-- [Installation](#installation)
-- [Documentation](#documentation)
-  - [Tree](#tree)
-  - [Import](#import)
-  - [Constructors](#constructors)
-  - [Methods](#methods)
-  - [Constants](#constants)
-  - [Types](#types)
-
 ## About
 
 Portable and simple schemas for property validation.
 
 ## Features
 
-- Easy and understandable schemas
-- Contains ready regex patterns
-- Portable schemas as a JSON file
-- Schemas can be declared for TypeScript
-- Schemas can be converted to [JSON Schema](https://json-schema.org). JSON Schema is OpenAPI compatible
-- Error messages are ready to be understood but can be edited if desired
+- Easy and understandable schemas.
+- Contains ready regex patterns.
+- Portable schemas as a JSON file.
+- Schemas can be declared for TypeScript.
+- Schemas can be converted to [JSON Schema](https://json-schema.org). JSON Schema is OpenAPI compatible.
+- Error messages are ready to be understood but can be edited if desired.
 
 ## Installation
 
